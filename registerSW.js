@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/QR-photo/sw.js', { scope: '/QR-photo/' })})}
